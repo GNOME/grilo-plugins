@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: grilo-plugins master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/grilo-plugins/issues/\n"
 "POT-Creation-Date: 2025-06-19 22:22+0000\n"
-"PO-Revision-Date: 2026-12-03 13:13+0000\n"
+"PO-Revision-Date: 2026-12-03 18:33+0000\n"
 "Last-Translator: Xavi Ivars <xavi.ivars@gmail.com>\n"
 "Language-Team: Catalan <tradgnome@softcatala.org>\n"
 "Language: ca@valencia\n"
@@ -383,7 +383,7 @@ msgstr "La consulta està buida"
 #: src/tracker/grl-tracker-source-api.c:1087
 #, c-format
 msgid "ID “%s” is not known in this source"
-msgstr "Es desconeix l'ID «%s» en aquesta font"
+msgstr "Es desconeix l'ID «%s» en esta font"
 
 #: src/tracker3/grl-tracker-source-priv.h:47
 msgid "A plugin for searching multimedia content using Tracker3"

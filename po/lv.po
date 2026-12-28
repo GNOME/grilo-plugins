@@ -2,21 +2,22 @@
 # This file is distributed under the same license as the PACKAGE package.
 #
 # SPDX-FileCopyrightText: 2013, 2014, 2016, 2018, 2020, 2024 Rūdolfs Mazurs <rudolfs.mazurs@gmail.com>
+# Rihards Priedītis <rprieditis@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/grilo-plugins/issues\n"
-"POT-Creation-Date: 2022-07-18 11:45+0000\n"
-"PO-Revision-Date: 2024-03-08 22:55+0200\n"
-"Last-Translator: Rūdolfs Mazurs <rudolfs.mazurs@gmail.com>\n"
-"Language-Team: Latvian <lata-l10n@googlegroups.com>\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/grilo-plugins/issues/\n"
+"POT-Creation-Date: 2025-06-19 22:22+0000\n"
+"PO-Revision-Date: 2026-12-21 21:41+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <translation-team-lv@googlegroups.com>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 :"
-" 2);\n"
-"X-Generator: Lokalize 23.08.1\n"
+"Plural-Forms: nplurals=3; plural=(n%10==0 || (n%100>=11 && n%100<=19) ? 0 : "
+"n%10==1 && n%100!=11 ? 1 : 2);\n"
+"X-Generator: Poedit 3.10\n"
 
 #: src/bookmarks/grl-bookmarks.c:60
 msgid "Bookmarks"
@@ -24,7 +25,7 @@ msgstr "Grāmatzīmes"
 
 #: src/bookmarks/grl-bookmarks.c:61
 msgid "A source for organizing media bookmarks"
-msgstr "Datu nesēju grāmatzīmju organizēšanas avots"
+msgstr "Avots mediju grāmatzīmju kārtošanai"
 
 #: src/bookmarks/grl-bookmarks.c:427
 msgid "Failed to get bookmark metadata"
@@ -39,7 +40,7 @@ msgstr "Neizdevās atrast grāmatzīmes — %s"
 #: src/podcasts/grl-podcasts.c:855 src/podcasts/grl-podcasts.c:887
 #, c-format
 msgid "Failed to remove: %s"
-msgstr "Neizdevās izņemt: %s"
+msgstr "Neizdevās noņemt: %s"
 
 #: src/bookmarks/grl-bookmarks.c:768 src/podcasts/grl-podcasts.c:928
 #: src/podcasts/grl-podcasts.c:961 src/podcasts/grl-podcasts.c:1813
@@ -53,16 +54,16 @@ msgstr "Neizdevās saglabāt: %s"
 #: src/podcasts/grl-podcasts.c:1713 src/podcasts/grl-podcasts.c:1747
 #: src/podcasts/grl-podcasts.c:1782
 msgid "No database connection"
-msgstr "Nav datubāžu savienojama"
+msgstr "Nav savienojuma ar datubāzi"
 
 #: src/chromaprint/grl-chromaprint.c:41
 msgid "A plugin to get metadata using gstreamer framework"
-msgstr "Spraudnis papildu metadatu saņemšanai, izmantojot gstreamer ietvaru"
+msgstr "Spraudnis metadatu iegūšanai, izmantojot gstreamer ietvaru"
 
 #: src/dleyna/grl-dleyna-source.c:34
 #, c-format
 msgid "A source for browsing the DLNA server “%s”"
-msgstr "DLNA servera “%s” pārlūkošanas avots"
+msgstr "DLNA servera „%s” pārlūkošanas avots"
 
 #: src/dleyna/grl-dleyna-source.c:279
 msgid "Upload failed, target source destroyed"
@@ -71,7 +72,7 @@ msgstr "Augšupielāde neizdevās, mērķa avots ir iznīcināts"
 #: src/dleyna/grl-dleyna-source.c:382
 #, c-format
 msgid "Upload failed, “%s”, transferred %lu of %lu bytes"
-msgstr "Augšupielāde neizdevās, “%s”, pārsūtīti %lu no %lu baitiem"
+msgstr "Augšupielāde neizdevās, „%s”, pārsūtīti %lu no %lu baitiem"
 
 #: src/dleyna/grl-dleyna-source.c:933
 #, c-format
@@ -81,12 +82,12 @@ msgstr "Neizdevās saņemt vienumu īpašības (BrowseObjects kļūda %d: %s)"
 #: src/dleyna/grl-dleyna-source.c:1572
 #, c-format
 msgid "Upload failed, URL missing on the media object to be transferred"
-msgstr "Augšupielāde neizdevās, trūkst pārsūtāmā mediju objekta URL "
+msgstr "Augšupielāde neizdevās, trūkst pārsūtāmā mediju objekta URL"
 
 #: src/dmap/grl-daap.c:51
 #, c-format
 msgid "A source for browsing the DAAP server “%s”"
-msgstr "DAAP servera “%s” pārlūkošanas avots"
+msgstr "DAAP servera „%s” pārlūkošanas avots"
 
 #: src/dmap/grl-daap-db.c:66 src/magnatune/grl-magnatune.c:122
 msgid "Albums"
@@ -94,7 +95,7 @@ msgstr "Albumi"
 
 #: src/dmap/grl-daap-db.c:68 src/magnatune/grl-magnatune.c:121
 msgid "Artists"
-msgstr "Mākslinieki"
+msgstr "Izpildītāji"
 
 #: src/dmap/grl-daap-db.c:291 src/magnatune/grl-magnatune.c:866
 #, c-format
@@ -104,7 +105,7 @@ msgstr "Nederīgs konteinera identifikators %s"
 #: src/dmap/grl-dpap.c:51
 #, c-format
 msgid "A source for browsing the DPAP server “%s”"
-msgstr "DPAP servera “%s” pārlūkošanas avots"
+msgstr "DPAP servera „%s” pārlūkošanas avots"
 
 #: src/dmap/grl-dpap-db.c:40
 msgid "Photos"
@@ -118,31 +119,31 @@ msgstr "Datņu sistēma"
 msgid "A source for browsing the filesystem"
 msgstr "Datņu sistēmas pārlūkošanas avots"
 
-#: src/filesystem/grl-filesystem.c:1171
+#: src/filesystem/grl-filesystem.c:1216
 #, c-format
 msgid "File %s does not exist"
-msgstr "Datne “%s” neeksistē"
+msgstr "Datne „%s” neeksistē"
 
-#: src/filesystem/grl-filesystem.c:1249 src/youtube/grl-youtube.c:1469
+#: src/filesystem/grl-filesystem.c:1294 src/youtube/grl-youtube.c:1469
 #, c-format
 msgid "Cannot get media from %s"
-msgstr "Nevar saņemt datus no %s"
+msgstr "Nevar saņemt mediju no %s"
 
-#: src/flickr/grl-flickr.c:58
+#: src/flickr/grl-flickr.c:53
 msgid "A source for browsing and searching Flickr photos"
 msgstr "Avots Flickr fotogrāfiju pārlūkošanai un meklēšanai"
 
 #. "%s" is a full user name, like "John Doe"
-#: src/flickr/grl-flickr.c:62
+#: src/flickr/grl-flickr.c:57
 #, c-format
 msgid "%s’s Flickr"
 msgstr "%s Flickr"
 
 #. "%s" is a full user name, like "John Doe"
-#: src/flickr/grl-flickr.c:64
+#: src/flickr/grl-flickr.c:59
 #, c-format
 msgid "A source for browsing and searching %s’s flickr photos"
-msgstr "Avots %s flickr fotogrāfiju pārlūkošanai un meklēšanai"
+msgstr "Avots %s Flickr fotogrāfiju pārlūkošanai un meklēšanai"
 
 #: src/freebox/grl-freebox.c:48
 msgid "Freebox TV"
@@ -162,11 +163,11 @@ msgstr "Avots Freebox radio kanālu pārlūkošanai"
 
 #: src/gravatar/grl-gravatar.c:46
 msgid "Avatar provider from Gravatar"
-msgstr "Avatar sniedzējs no Gravatar"
+msgstr "Gravatar avatāru sniedzējs"
 
 #: src/gravatar/grl-gravatar.c:47
 msgid "A plugin to get avatars for artist and author fields"
-msgstr "Spraudnis, lai saņemtu avatarus no mākslinieku un autoru laukiem"
+msgstr "Spraudnis avatāru iegūšanai mākslinieka un autora laukiem"
 
 #: src/local-metadata/grl-local-metadata.c:42
 msgid "Local Metadata Provider"
@@ -177,7 +178,7 @@ msgid "A source providing locally available metadata"
 msgstr "Avots, kas nodrošina lokāli pieejamus metadatus"
 
 #: src/local-metadata/grl-local-metadata.c:381
-#: src/metadata-store/grl-metadata-store.c:784 src/raitv/grl-raitv.c:869
+#: src/metadata-store/grl-metadata-store.c:784
 #: src/tracker3/grl-tracker-source-api.c:375
 #: src/tracker3/grl-tracker-source-api.c:410
 #: src/tracker/grl-tracker-source-api.c:530
@@ -209,7 +210,7 @@ msgstr "Neizdevās saņemt datubāzi no magnatune: %s"
 #: src/magnatune/grl-magnatune.c:451
 #, c-format
 msgid "Failed to save database from magnatune: “%s”"
-msgstr "Neizdevās saglabāt datubāzi no magnatune — “%s”"
+msgstr "Neizdevās saglabāt datubāzi no magnatune — „%s”"
 
 #: src/magnatune/grl-magnatune.c:722
 #, c-format
@@ -219,7 +220,7 @@ msgstr "Neizdevās saņemt tabulu no magnatune datubāzes: %s"
 #: src/magnatune/grl-magnatune.c:738
 #, c-format
 msgid "Fail before returning media to user: %s"
-msgstr "Neveiksme pirms lietotājs saņēmis datus — %s"
+msgstr "Kļūda pirms mediju atgriešanas lietotājam — %s"
 
 #: src/metadata-store/grl-metadata-store.c:40
 msgid "Metadata Store"
@@ -249,30 +250,22 @@ msgstr "Neizdevās atjaunināt metadatus"
 #: src/metadata-store/grl-metadata-store.c:785
 #: src/metadata-store/grl-metadata-store.c:830
 msgid "“source-id” not available"
-msgstr "“source-id” nav pieejams"
+msgstr "„source-id” nav pieejams"
 
 #: src/metadata-store/grl-metadata-store.c:805
 msgid "Failed to resolve"
 msgstr "Neizdevās uzmeklēt"
 
 #: src/metadata-store/grl-metadata-store.c:942
-#: src/metadata-store/grl-metadata-store.c:979 src/raitv/grl-raitv.c:423
+#: src/metadata-store/grl-metadata-store.c:979
 #: src/shoutcast/grl-shoutcast.c:749
 #, c-format
 msgid "Failed to search: %s"
 msgstr "Neizdevās meklēt — %s"
 
-#: src/opensubtitles/grl-opensubtitles.c:40
-msgid "OpenSubtitles Provider"
-msgstr "OpenSubtitles sniedzējs"
-
-#: src/opensubtitles/grl-opensubtitles.c:41
-msgid "A source providing a list of subtitles for a video"
-msgstr "Avots, kas sniedz sarakstu ar video subtitriem"
-
 #: src/optical-media/grl-optical-media.c:44
 msgid "Optical Media"
-msgstr "Optiskais datu nesējs"
+msgstr "Optiskie datu nesēji"
 
 #: src/optical-media/grl-optical-media.c:45
 msgid "A source for browsing optical media"
@@ -307,7 +300,7 @@ msgstr "Neizdevās saņemt informāciju par podraidēm"
 #: src/podcasts/grl-podcasts.c:1499 src/podcasts/grl-podcasts.c:1519
 #, c-format
 msgid "Failed to get podcasts list: %s"
-msgstr "Neizdevās saņemt grāmatzīmju sarakstu: %s"
+msgstr "Neizdevās saņemt podraižu sarakstu: %s"
 
 #: src/podcasts/grl-podcasts.c:1572 src/podcasts/grl-podcasts.c:1587
 msgid "Failed to get podcast stream metadata"
@@ -325,123 +318,18 @@ msgstr "Nevar izveidot konteinerus. Tiek pieņemtas tikai plūsmas"
 msgid "URL required"
 msgstr "Nepieciešams URL"
 
-#: src/raitv/grl-raitv.c:49
-msgid "Most Popular"
-msgstr "Vispopulārākais"
-
-#: src/raitv/grl-raitv.c:52
-msgid "Recent"
-msgstr "Nesenās"
-
-#: src/raitv/grl-raitv.c:93
-msgid "A source for browsing and searching Rai.tv videos"
-msgstr "Avots Rai.tv video pārlūkošanai un meklēšanai"
-
-#: src/raitv/grl-raitv.c:164
-msgid "All"
-msgstr "Visi"
-
-#: src/raitv/grl-raitv.c:165
-msgid "Black and White"
-msgstr "Melns un balts"
-
-#: src/raitv/grl-raitv.c:166
-msgid "Cinema"
-msgstr "Kinoteātra"
-
-#: src/raitv/grl-raitv.c:167
-msgid "Comedians"
-msgstr "Komiķi"
-
-#: src/raitv/grl-raitv.c:168
-msgid "Chronicle"
-msgstr "Hronikas"
-
-#: src/raitv/grl-raitv.c:169
-msgid "Culture"
-msgstr "Kultūra"
-
-#: src/raitv/grl-raitv.c:170
-msgid "Economy"
-msgstr "Ekonomika"
-
-#: src/raitv/grl-raitv.c:171
-msgid "Fiction"
-msgstr "Daiļliteratūra"
-
-#: src/raitv/grl-raitv.c:172
-msgid "Junior"
-msgstr "Bērniem"
-
-#: src/raitv/grl-raitv.c:173
-msgid "Investigations"
-msgstr "Izmeklēšanas"
-
-#: src/raitv/grl-raitv.c:174
-msgid "Interviews"
-msgstr "Intervijas"
-
-#: src/raitv/grl-raitv.c:175
-msgid "Music"
-msgstr "Mūzika"
-
-#: src/raitv/grl-raitv.c:176
-msgid "News"
-msgstr "Ziņas"
-
-#: src/raitv/grl-raitv.c:177
-msgid "Health"
-msgstr "Veselība"
-
-#: src/raitv/grl-raitv.c:178
-msgid "Satire"
-msgstr "Satīra"
-
-#: src/raitv/grl-raitv.c:180
-msgid "Society"
-msgstr "Sabiedrība"
-
-#: src/raitv/grl-raitv.c:181
-msgid "Show"
-msgstr "Rādīt"
-
-#: src/raitv/grl-raitv.c:182
-msgid "Sport"
-msgstr "Sports"
-
-#: src/raitv/grl-raitv.c:183
-msgid "History"
-msgstr "Vēsture"
-
-#: src/raitv/grl-raitv.c:184
-msgid "Politics"
-msgstr "Politika"
-
-#: src/raitv/grl-raitv.c:185
-msgid "Leisure"
-msgstr "Brīvais brīdis"
-
-#: src/raitv/grl-raitv.c:186
-msgid "Travel"
-msgstr "Ceļošana"
-
-#: src/raitv/grl-raitv.c:616
-#, c-format
-msgid "Failed to browse: %s"
-msgstr "Neizdevās pārlūkot: %s"
-
 #: src/shoutcast/grl-shoutcast.c:60
 msgid "A source for browsing SHOUTcast radios"
-msgstr "Avots mūzikas pārlūkošanai SHOUTcast radio"
+msgstr "Avots SHOUTcast radiostaciju pārlūkošanai"
 
 #: src/shoutcast/grl-shoutcast.c:409 src/shoutcast/grl-shoutcast.c:463
 msgid "Failed to parse response"
-msgstr "Neizdevās saprast atbildi"
+msgstr "Neizdevās analizēt atbildi"
 
 #: src/shoutcast/grl-shoutcast.c:455
 #, c-format
 msgid "Cannot find media %s"
-msgstr "Nevar atrast datu nesējus %s"
+msgstr "Nevar atrast mediju %s"
 
 #: src/shoutcast/grl-shoutcast.c:551
 #, c-format
@@ -450,7 +338,7 @@ msgstr "Neizdevās savienoties: %s"
 
 #: src/shoutcast/grl-shoutcast.c:750
 msgid "non-NULL search text is required"
-msgstr "Nepieciešams ne NULL meklēšanas teksts"
+msgstr "nepieciešams ne NULL meklēšanas teksts"
 
 #: src/thetvdb/grl-thetvdb.c:93
 msgid "A source for fetching metadata of television shows"
@@ -471,13 +359,13 @@ msgstr "Attālie dati nesatur derīgu identifikatoru"
 #: src/tracker/grl-tracker-source-api.c:484
 #, c-format
 msgid "Failed to query: %s"
-msgstr "Neizdevās vaicāt: %s"
+msgstr "Neizdevās izpildīt vaicājumu: %s"
 
 #: src/tracker3/grl-tracker-source-api.c:455
 #: src/tracker/grl-tracker-source-api.c:585
 #, c-format
 msgid "Failed to get media from uri: %s"
-msgstr "Neizdevās saņemt mediju no uri — %s"
+msgstr "Neizdevās saņemt mediju no URI — %s"
 
 #: src/tracker3/grl-tracker-source-api.c:605
 #: src/tracker/grl-tracker-source-api.c:816
@@ -489,7 +377,7 @@ msgstr "Tukšs vaicājums"
 #: src/tracker/grl-tracker-source-api.c:1087
 #, c-format
 msgid "ID “%s” is not known in this source"
-msgstr "ID “%s” nav zināms šim avotam"
+msgstr "ID „%s” nav zināms šim avotam"
 
 #: src/tracker3/grl-tracker-source-priv.h:47
 msgid "A plugin for searching multimedia content using Tracker3"
@@ -529,74 +417,3 @@ msgstr "Nederīgs plūsmas identifikators %s"
 #, c-format
 msgid "Invalid category identifier %s"
 msgstr "Nederīgs kategorijas identifikators %s"
-
-#~ msgid "A source for browsing and searching Jamendo music"
-#~ msgstr "Avots Jamendo mūzikas pārlūkošanai un meklēšanai"
-
-#~ msgid "Albums of the week"
-#~ msgstr "Nedēļas albumi"
-
-#~ msgid "Tracks of the week"
-#~ msgstr "Nedēļas celiņi"
-
-#~ msgid "New releases"
-#~ msgstr "Jaunie izdevumi"
-
-#~ msgid "Top artists"
-#~ msgstr "Topa izpildītāji"
-
-#~ msgid "Top albums"
-#~ msgstr "Topa albumi"
-
-#~ msgid "Top tracks"
-#~ msgstr "Topa celiņi"
-
-#~ msgid "Feeds"
-#~ msgstr "Plūsmas"
-
-#, c-format
-#~ msgid "Invalid identifier %s"
-#~ msgstr "Nederīgs identifikators %s"
-
-#, c-format
-#~ msgid "Failed to browse: %s is a track"
-#~ msgstr "Neizdevās pārlūkot: %s ir celiņš"
-
-#, c-format
-#~ msgid "Malformed query “%s”"
-#~ msgstr "Slikti noformēts vaicājums “%s”"
-
-#~ msgid "A source for browsing and searching Vimeo videos"
-#~ msgstr "Avots Vimeo video pārlūkošanai un meklēšanai"
-
-#~ msgid "Top Favorites"
-#~ msgstr "Topa iecienītie"
-
-#~ msgid "Most Viewed"
-#~ msgstr "Visvairāk skatītie"
-
-#~ msgid "Most Recent"
-#~ msgstr "Visnesenākie"
-
-#~ msgid "Most Discussed"
-#~ msgstr "Visvairāk apspriestie"
-
-#~ msgid "Most Linked"
-#~ msgstr "Ar visvairāk saitēm"
-
-#~ msgid "Most Responded"
-#~ msgstr "Visvairāk atbildes"
-
-#~ msgid "Recently Featured"
-#~ msgstr "Nesen parādījušies"
-
-#~ msgid "Watch On Mobile"
-#~ msgstr "Skatīt mobilajā"
-
-#~| msgid "Removable - %s"
-#~ msgid "Removable — %s"
-#~ msgstr "Noņemams — %s"
-
-#~ msgid "Local files"
-#~ msgstr "Vietējās datnes"
-
